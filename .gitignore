@@ -1,0 +1,28 @@
+# Environment
+.env
+.venv
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Database
+instance/
+*.db
+*.db-shm
+*.db-wal
+
+# Uploads
+/static/uploads/
+
+# IDE & OS specific
+.idea/
+.vscode/
+*.swp
+*.suo
+.DS_Store
+Thumbs.db
