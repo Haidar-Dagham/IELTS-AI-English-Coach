@@ -36,7 +36,7 @@ The application provides a seamless and intuitive user experience, from structur
 <p align="center">
   <strong>2. Detailed Lesson Progression</strong><br>
   <em>Each part expands to show individual lessons, with locked progression to ensure a structured learning path.</em><br>
-  <img src="screenshots/02-screencapture-english-coach-list-p1.jpg" width="600" alt="Expanded view of Part 1 lessons, showing completed and locked lessons.">
+  <img src="screenshots/02-screencapture-english-coach-list-p1.png" width="600" alt="Expanded view of Part 1 lessons, showing completed and locked lessons.">
 </p>
 <br>
 
@@ -84,7 +84,7 @@ The application provides a seamless and intuitive user experience, from structur
 <p align="center">
   <strong>8. Reading Comprehension & AI Analysis</strong><br>
   <em>After submitting answers for the reading passage, the user immediately receives a score and detailed, constructive feedback from the AI.</em><br>
-  <img src="screenshots/08-screencapture-test-session-s2-res.jpg" width="600" alt="AI-generated results and feedback for the Reading section.">
+  <img src="screenshots/08-screencapture-test-session-s2-res.png" width="600" alt="AI-generated results and feedback for the Reading section.">
 </p>
 <br>
 
@@ -100,7 +100,7 @@ The application provides a seamless and intuitive user experience, from structur
 <p align="center">
   <strong>10. Writing Task 1 Interface</strong><br>
   <em>Users compose their response in a text editor with a dedicated timer to simulate real exam conditions.</em><br>
-  <img src="screenshots/10-screencapture-test-session-s3-p1.jpg" width="600" alt="The user interface for composing the Writing Task 1 response.">
+  <img src="screenshots/10-screencapture-test-session-s3-p1.png" width="600" alt="The user interface for composing the Writing Task 1 response.">
 </p>
 <br>
 
@@ -130,7 +130,7 @@ The application provides a seamless and intuitive user experience, from structur
 <p align="center">
   <strong>14. AI-Powered Speaking Analysis</strong><br>
   <em>Once submitted, the audio is transcribed and analyzed by Gemini AI, which provides detailed feedback on pronunciation, fluency, and vocabulary, along with a band score.</em><br>
-  <img src="screenshots/14-screencapture-test-session-s4-res.jpg" width="600" alt="AI-generated feedback for the Speaking section, including a transcript and score.">
+  <img src="screenshots/14-screencapture-test-session-s4-res.png" width="600" alt="AI-generated feedback for the Speaking section, including a transcript and score.">
 </p>
 <br>
 
@@ -175,6 +175,6 @@ This project showcases a deep understanding of modern web technologies, software
 
 IELTS AI English Coach is a complete, fully functional portfolio project. While the source code is private to maintain its uniqueness, I am eager to provide a live demo or discuss the technical architecture and my development process in detail.
 
-* **Author**: Haidar Dagham
+* **Developer**: Haidar Dagham
 * **Website**: [DAGHAM.com](https://www.dagham.com/)
 * **GitHub**: [@Haidar-Dagham](https://github.com/Haidar-Dagham)
